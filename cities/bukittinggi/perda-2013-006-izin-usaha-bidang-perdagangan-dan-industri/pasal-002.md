@@ -1,0 +1,2 @@
+# Pasal 2
+Azaz dalam pemberian izin adalah untuk memberikan kepastian hukum dan kepastian berusaha bagi perusahaan yang telah melaksanakan kewajibannya melengkapi legalitas usahanya dengan cepat, mudah, transparan, pasti dan terjangkau dalam perizinan dan non perizinan dalam memberikan pelayanan publik yang berkualitas melalui suatu tahapan yang sistematis dan sesuai dengan prosedur serta peraturan perundang-undangan yang berlaku.
