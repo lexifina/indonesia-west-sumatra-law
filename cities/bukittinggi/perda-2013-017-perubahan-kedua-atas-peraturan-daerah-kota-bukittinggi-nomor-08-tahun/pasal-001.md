@@ -1,0 +1,7 @@
+# Pasal I
+Ketentuan Pasal 3 dalam Peraturan Daerah Kota Bukittinggi Nomor 08 Tahun 2010 tentang Penyertaan Modal Daerah ke Dalam PT. Bank Pembangunan Daerah Sumatera Barat (Lembaran Daerah Kota Bukittinggi Tahun 2010 Nomor 8) sebagaimana telah diubah dengan Peraturan Daerah Kota Bukittinggi Nomor 12 Tahun 2012 (Lembaran Daerah Kota Bukittinggi Tahun 2012 Nomor 12) diubah, sehingga berbunyi sebagai berikut :
+Pasal 3
+(1) Pemerintah Daerah melakukan penambahan penyertaan modal daerah ke dalam Modal PT. Bank Pembangunan Daerah Sumatera Barat sebesar Rp.3.932.000.000, - (tiga milyar sembilan ratus tiga puluh dua juta rupiah) berdasarkan hasil Rapat Umum Pemegang Saham dengan berpedoman kepada peraturan perundang-undangan yang berlaku.
+(2) Penyertaan modal daerah yang telah dilakukan sebelum penambahan sebagaimana dimaksud pada ayat (1) berjumlah sebesar Rp.10.426.000.000,- (sepuluh milyar empat ratus dua puluh enam juta rupiah), dalam bentuk saham Seri A @ Rp. 1.000.000,- (satu juta rupiah) atau total saham sebanyak 10.426 lembar.
+(3) Jumlah penyertaan modal daerah sebagaimana dimaksud pada ayat (1) dan ayat (2) adalah sebesar Rp.14.358.000.000,- (empat belas milyar tiga ratus lima puluh delapan juta rupiah), dalam bentuk saham Seri A @ Rp. 1.000.000,- (satu juta rupiah) atau total saham sebanyak 14.358 lembar.
+(4) Sumber dana penambahan penyertaan modal daerah sebagaimana dimaksud pada ayat (1) dianggarkan dalam Perubahan Anggaran Pendapatan dan Belanja Daerah Kota Bukittinggi Tahun Anggaran 2013.
