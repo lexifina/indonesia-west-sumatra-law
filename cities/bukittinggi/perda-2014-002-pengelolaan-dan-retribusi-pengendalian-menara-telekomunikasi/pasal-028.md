@@ -1,0 +1,2 @@
+# Pasal 28
+Untuk kepentingan pembangunan Menara Telekomunikasi yang memerlukan kriteria khusus seperti untuk keperluan meteorologi dan geofisika, navigasi penerbangan, pencarian dan pertolongan kecelakaan, penyelenggaraan telekomunikasi khusus instansi Pemerintahan tertentu serta keperluan transmisi Jaringan Telekomunikasi Utama ( Backbone ) dikecualikan dari ketentuan sebagaimana dimaksud dalam Pasal 25.
