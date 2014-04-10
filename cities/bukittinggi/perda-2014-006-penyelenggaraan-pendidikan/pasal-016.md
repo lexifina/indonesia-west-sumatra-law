@@ -1,0 +1,2 @@
+# Pasal 16
+(1) Jalur pendidikan terdiri atas pendidikan formal, non formal dan informal yang saling melengkapi satu dengan yang lainnya (2) Jenjang pendidikan terdiri atas pendidikan dasar dan pendidikan menengah (3) Jenis pendidikan yang mencakup pendidikan umum, kejuruan, agama dan khusus (4) Jalur, jenjang dan jenis pendidikan sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) diwujudkan dalam bentuk satuan pendidikan yang diselenggarakan oleh Pemerintah Daerah dan/atau masyarakat
