@@ -1,0 +1,17 @@
+# Pasal 44
+(1) RTBL memuat :
+a. program bangunan dan lingkungan;
+b. rencana umum dan panduan rancangan;
+c. rencana investasi;
+d. ketentuan pengendalian rencana; dan e. pedoman pengendalian pelaksanaan.
+(2) Program bangunan dan lingkungan sebagaimana dimaksud pada ayat (1) huruf a memuat jenis, jumlah, besaran, dan luasan bangunan gedung, serta kebutuhan ruang terbuka hijau, fasilitas umum, fasilitas sosial, prasarana aksesibilitas, sarana pencahayaan, dan sarana penyehatan lingkungan, baik berupa penataan prasarana dan sarana yang sudah ada maupun baru.
+(3) Rencana umum dan panduan rancangan sebagaimana dimaksud pada ayat (1) hutuf b merupakan ketentuan-ketentuan tata bangunan dan lingkungan pada suatu lingkungan/kawasan yang memuat rencana peruntukan lahan makro dan mikro, rencana perpetakan, rencana tapak, rencana sistem pergerakan, rencana aksesibilitas lingkungan, rencana prasarana dan sarana lingkungan, rencana wujud visual bangunan, dan ruang terbuka hijau.
+(4) Rencana investasi sebagaimana dimaksud pada ayat (1) huruf c merupakan arahan program investasi bangunan gedung dan lingkungannya yang disusun berdasarkan program bangunan dan lingkungan serta ketentuan rencana umum dan panduan rencana yang memperhitungkan kebutuhan nyata para pemangku kepentingan dalam proses pengendalian investasi dan pembiayaan dalam penataan lingkungan/kawasan, dan merupakan rujukan bagi para pemangku kepentingan untuk menghitung kelayakan investasi dan pembiayaan suatu penataan atau pun menghitung tolok ukur keberhasilan investasi, sehingga tercapai kesinambungan pentahapan pelaksanaan pembangunan.
+(5) Ketentuan pengendalian rencana sebagaimana dimaksud pada ayat (1) huruf d merupakan alat mobilisasi peran masing-masing pemangku kepentingan pada masa pelaksanaan atau masa pemberlakuan RTBL sesuai dengan kapasitasnya dalam suatu sistem yang disepakati bersama, dan berlaku sebagai rujukan bagi para pemangku kepentingan untuk mengukur tingkat keberhasilan kesinambungan pentahapan pelaksanaan pembangunan.
+(6) Pedoman pengendalian pelaksanaan sebagaimana dimaksud pada ayat (1) huruf d merupakan alat untuk mengarahkan perwujudan pelaksanaan penataan bangunan dan lingkungan/kawasan yang berdasarkan dokumen RTBL, dan memandu pengelolaan kawasan agar dapat berkualitas, meningkat, dan berkelanjutan.
+(7) RTBL disusun berdasarkan pada pola penataan bangunan gedung dan lingkungan yang ditetapkan oleh Pemerintah Daerah dan/atau masyarakat serta dapat dilakukan melalui kemitraan Pemerintah Daerah dengan swasta dan/atau masyarakat sesuai dengan tingkat permasalahan pada lingkungan/kawasan bersangkutan dengan mempertimbangkan pendapat para ahli dan masyarakat.
+(8) Pola penataan bangunan gedung dan lingkungan sebagaimana dimaksud pada ayat (7) meliputi pembangunan baru (new development), pembangunan sisipan parsial ( infill development ), peremajaan kota ( urban renewal ), pembangunan kembali wilayah perkotaan ( urban redevelopment ), pembangunan untuk menghidupkan kembali wilayah perkotaan ( urban revitalization ), dan pelestarian kawasan.
+(9) RTBL yang didasarkan pada berbagai pola penataan bangunan gedung dan lingkungan sebagaimana dimaksud pada ayat (8) ini ditujukan bagi berbagai status kawasan seperti kawasan baru yang potensial berkembang, kawasan terbangun, kawasan yang dilindungi dan dilestarikan, atau kawasan yang bersifat gabungan atau campuran dari ketiga jenis kawasan pada ayat ini.
+(10) RTBL ditetapkan dengan peraturan Walikota.
+Paragraf 8
+Persyaratan Keandalan Bangunan Gedung
