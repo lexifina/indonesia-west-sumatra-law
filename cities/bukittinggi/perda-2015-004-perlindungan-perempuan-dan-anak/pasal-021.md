@@ -1,0 +1,7 @@
+# Pasal 21
+(1) Apabila orang tua atau wali merasa tidak mampu atau melalaikan kewajibannya dalam pengasuhan anak, keluarga sedarah, sekaum atau sesuku dapat mengajukan permohonan ke pengadilan di wilayah hukumnya meliputi wilayah tempat tinggal si anak untuk mencabut hak asuh dari orang tua atau wali lama dan menetapkan permohonan sebagai wali yang baru, baik sebagai orang tua asuh, maupun sebagai orang tua angkat.
+(2) Apabila orang tua, kerabat, kaum, suku, paruik atau wali melalaikan kewajibannya dalam pengasuhan dan perlindungan anak, atas laporan dari masyarakat, sebuah panti asuhan dapat mengajukan permohonan ke pengadilan yang wilayah hukumnya meliputi tempat tinggal si anak untuk mencabut kuasa asuh orang tua atau wali yang lama dan menunjuk panti asuhan yang bersangkutan sebagai wali asuh atau orang tua angkat yang baru.
+(3) Wali atau orang tua baru, baik berupa perorangan atau panti asuhan yang ditunjuk harus mempunyai agama yang sesuai dengan agama orang tua si anak.
+(4) Apabila seorang anak terlantar tidak diketahui agama orang tuanya, maka si anak diasuh oleh orang atau panti sosial berdasarkan agama mayoritas penduduk setempat.
+(5) Penunjukan orang tua asuh atau orang tua angkat yang baru tidak memutuskan hubungan hukum dengan orang tua kandung dan semua kerabatnya.
+(6) Orang tua yang telah dicabut kuasa asuhnya terhadap seorang anak, tetap mempunyai kewajiban dalam menanggung biaya pengasuhan anaknya.
