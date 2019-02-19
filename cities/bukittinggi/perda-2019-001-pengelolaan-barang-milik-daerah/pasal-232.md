@@ -1,0 +1,3 @@
+# Pasal 232
+(1) Pengamanan fisik terhadap kendaraan dinas operasional sebagaimana dimaksud dalam Pasal 229 huruf c dilakukan dengan membuat surat pernyataan tanggung jawab atas kendaraan dinas operasional dan ditandatangani oleh Pengguna Barang/Kuasa Pengguna Barang dengan penanggung jawab kendaraan dinas operasional.
+(2) Pengembalian kendaraan dinas operasional dituangkan dalam berita acara penyerahan kembali; dan (3) Apabila kendaraan dinas hilang akibat dari kesalahan, kelalaian atau penyimpangan dari ketentuan, maka pejabat/penanggung jawab yang menggunakan kendaraan dinas bertanggungjawab terhadap kendaraan dinas yang hilang.
