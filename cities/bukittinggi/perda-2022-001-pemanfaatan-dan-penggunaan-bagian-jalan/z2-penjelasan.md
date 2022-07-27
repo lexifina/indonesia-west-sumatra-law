@@ -1,0 +1,134 @@
+# Penjelasan
+PENJELASAN ATAS PERATURAN DAERAH KOTA BUKITTINGGI NOMOR 1 TAHUN 2022 TENTANG PEMANFAATAN DAN PENGGUNAAN BAGIAN JALAN
+I. Umum Jalan sebagai salah satu prasarana transportasi memiliki peranan yang sangat penting dalam mencapai sasaran pembangunan, pertumbuhan ekonomi, dan keadilan sosial. Oleh karenanya, penyelenggaraan Jalan perlu dilaksanakan sedemikian rupa sehingga dapat melindungi keselamatan para pengguna Jalan.
+Berdasarkan Undang-Undang Nomor 38 Tahun 2004 tentang Jalan, Pemerintah Daerah mempunyai wewenang dalam penyelenggaraan Jalan sesuai dengan kewenangannya. Salah satu aspek strategis dalam penyelenggaraan Jalan adalah pengaturan mengenai Penggunaan dan Pemanfaatan Bagian Jalan yang mencakup di dalamnya pemberian izin, dispensasi, dan rekomendasi.
+Pengaturan kebijakan pemanfaatan dan Penggunaan Bagian Jalan dalam Peraturan Daerah ini juga ditujukan untuk memberikan kepastian hukum bagi pelaksanaan pemanfaatan dan Penggunaan Bagian Jalan yang merupakan wewenang dan tanggung jawab Pemerintah Daerah, dan pengaturannya disesuaikan dengan kondisi dan kebutuhan daerah dengan tetap berpedoman pada ketentuan peraturan perundang-undangan.
+Ruang lingkup pengaturan, jangkauan, dan arah pengaturan Peraturan Daerah ini diarahkan pada ketentuan mengenai pengaturan kewenangan pemerintah daerah pemanfaatan dan penggunaan bagian Jalan, izin, rekomendasi, dispensasi pemanfaatan dan penggunaan bagian Jalan, hak, kewajiban dan larangan, pembinaan, dan pengawasan, peran serta masyarakat, serta pembiayaan.
+II. PASAL DEMI PASAL
+Pasal 1
+Cukup Jelas
+Pasal 2
+Cukup Jelas
+Pasal 3
+Cukup Jelas
+Pasal 4
+Cukup Jelas
+Pasal 5
+Cukup Jelas
+Pasal 6
+Cukup Jelas
+Pasal 7
+Cukup Jelas
+Pasal 8
+Ayat (1) Cukup Jelas Ayat (2) Cukup Jelas Ayat (3) Cukup Jelas Ayat (4) Yang dimaksud dengan saluran lingkungan adalah jaringan pembuangan air yg berfungsi mengeringkan bagian-bagian wilayah administrasi kota dari genangan air, baik dari hujan lokal maupun luapan sungai yang melintas di dalam kota.
+Ayat (5) Cukup Jelas
+Pasal 9
+Cukup Jelas
+Pasal 10
+Cukup Jelas
+Pasal 11
+Cukup Jelas
+Pasal 12
+Cukup Jelas
+Pasal 13
+Cukup Jelas
+Pasal 14
+Cukup Jelas
+Pasal 15
+Cukup Jelas
+Pasal 16
+Cukup Jelas
+Pasal 17
+Cukup Jelas
+Pasal 18
+Cukup Jelas
+Pasal 19
+Cukup Jelas
+Pasal 20
+Cukup Jelas
+Pasal 21
+Cukup Jelas
+Pasal 22
+Cukup Jelas
+Pasal 23
+Cukup Jelas
+Pasal 24
+Ayat (1) Cukup Jelas Ayat (2) Cukup Jelas Ayat (3) Yang dimaksud dengan faktor keamanan 1,5 (satu koma lima) adalah indek pengali dari faktor keamanan standar struktur bangunan.
+Pasal 25
+Cukup Jelas
+Pasal 26
+Cukup Jelas
+Pasal 27
+Cukup Jelas
+Pasal 28
+Ayat (1) Cukup Jelas Ayat (2) Cukup Jelas Ayat (3) Cukup Jelas Ayat (4) Yang dimaksud dengan faktor keamanan 1,5 (satu koma lima) adalah indek pengali dari faktor keamanan standar struktur bangunan.
+Ayat (5) Cukup Jelas
+Pasal 29
+Cukup Jelas
+Pasal 30
+Cukup Jelas
+Pasal 31
+Cukup Jelas
+Pasal 32
+Cukup Jelas
+Pasal 33
+Cukup Jelas
+Pasal 34
+Cukup Jelas
+Pasal 35
+Cukup Jelas
+Pasal 36
+Cukup Jelas
+Pasal 37
+Cukup Jelas
+Pasal 38
+Cukup Jelas
+Pasal 39
+Cukup Jelas
+Pasal 40
+Cukup Jelas
+Pasal 41
+Cukup Jelas
+Pasal 42
+Cukup Jelas
+Pasal 43
+Cukup Jelas
+Pasal 44
+Cukup Jelas
+Pasal 45
+Cukup Jelas
+Pasal 46
+Cukup Jelas
+Pasal 47
+Cukup Jelas
+Pasal 48
+Cukup Jelas
+Pasal 49
+Cukup Jelas
+Pasal 50
+Cukup Jelas
+Pasal 51
+Cukup Jelas
+Pasal 52
+Cukup Jelas
+Pasal 53
+Cukup Jelas
+Pasal 54
+Cukup Jelas
+Pasal 55
+Cukup Jelas
+Pasal 56
+Cukup Jelas
+Pasal 57
+Cukup Jelas
+Pasal 58
+Cukup Jelas
+Pasal 59
+Cukup Jelas
+Pasal 60
+Cukup Jelas
+Pasal 61
+Cukup Jelas
+Pasal 62
+Cukup Jelas
+TAMBAHAN LEMBARAN DAERAH KOTA BUKITTINGGI NOMOR 1
