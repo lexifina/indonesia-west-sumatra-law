@@ -1,0 +1,2 @@
+# Pasal 99
+Dalam hal Walikota dan DPRD tidak menyepakati bersama rancangan KUA dan rancangan PPAS sebagaimana dimaksud dalam Pasal 97 ayat (1), paling lama 6 (enam) minggu sejak rancangan KUA dan rancangan PPAS disampaikan kepada DPRD, Walikota menyampaikan Rancangan Peraturan Daerah tentang APBD kepada DPRD berdasarkan RKPD, rancangan KUA, dan rancangan PPAS yang disusun Walikota, untuk dibahas dan disetujui bersama antara Walikota dengan DPRD sesuai dengan ketentuan peraturan perundang-undangan.

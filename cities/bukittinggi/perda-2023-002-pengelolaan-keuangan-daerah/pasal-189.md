@@ -1,0 +1,3 @@
+# Pasal 189
+(1) Dalam hal keadaan luar biasa yang menyebabkan estimasi penerimaan dalam APBD mengalami kenaikan lebih dari 50% (lima puluh persen) sebagaimana dimaksud dalam Pasal 188 ayat (2) dapat dilakukan penambahan Kegiatan, sub Kegiatan baru, dan/atau peningkatan capaian Sasaran Kinerja Program, Kegiatan, dan sub Kegiatan dalam tahun anggaran berkenaan.
+(2) Dalam hal keadaan luar biasa yang menyebabkan estimasi penerimaan dalam APBD mengalami penurunan lebih dari 50% (lima puluh persen) sebagaimana dimaksud dalam Pasal 188 ayat (2) dapat dilakukan penjadwalan ulang dan/atau pengurangan capaian Sasaran Kinerja Program, Kegiatan, dan sub Kegiatan lainnya dalam tahun anggaran berkenaan.

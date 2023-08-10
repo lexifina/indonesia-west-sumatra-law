@@ -1,0 +1,5 @@
+# Pasal 213
+(1) Laporan keuangan Pemerintah Daerah sebagaimana dimaksud dalam Pasal 211 dan Pasal 212 dilakukan reviu oleh aparat pengawas internal Pemerintah Daerah sesuai dengan ketentuan peraturan perundang-undangan sebelum disampaikan kepada Badan Pemeriksa Keuangan untuk dilakukan pemeriksaan.
+(2) Laporan keuangan Pemerintah Daerah sebagaimana dimaksud pada ayat (1) disampaikan kepada Badan Pemeriksa Keuangan paling lambat 3 (tiga) bulan setelah tahun anggaran berakhir.
+(3) Laporan keuangan Pemerintah Daerah sebagaimana dimaksud pada ayat (1) disertai dengan surat pernyataan Walikota yang menyatakan bahwa pengelolaan APBD yang menjadi tanggung jawabnya telah diselenggarakan berdasarkan sistem pengendalian intern yang memadai, standar akutansi pemerintahan, dan sesuai dengan ketentuan peraturan perundang-undangan.
+(4) Dalam hal Badan Pemeriksa Keuangan belum menyampaikan laporan Hasil pemeriksaan paling lambat 2 (dua) bulan setelah menerima laporan keuangan dari Pemerintah Daerah, rancangan Peraturan Daerah tentang pertanggungjawaban pelaksanaan APBD diajukan kepada DPRD.

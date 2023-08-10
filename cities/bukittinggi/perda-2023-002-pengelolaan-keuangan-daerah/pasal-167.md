@@ -1,0 +1,4 @@
+# Pasal 167
+Pelaksanaan pembayaran atas keterlambatan pembayaran terhadap pekerjaan yang telah diselesaikan 100% (seratus persen) pada tahun berkenaan sebagaimana dimaksud dalam Pasal 166 huruf a dan pelaksanaan pembayaran atas perpanjangan waktu pelaksanaan pekerjaan sesaui ketentuan peraturan perundang-udangan yang mengatur mengenai pengadaan barang dan jasa sebagaimana dimaksud dalam Pasal 166 huruf b dilakukan dengan tahapan:
+a. melakukan perubahan Peraturan Walikota tentang Penjabaran APBD dan diberitahukan kepada pimpinan DPRD untuk selnjutnya ditampung dalam Peraturan Daerah tentang Perubahan APBD;
+b. pembayaran atas kewajiban pihak ketiga dianggarkan dalam program, kegiatan, dan sub kegiatan serta kode rekening belanja berkenaan; dan c. mengesahkan DPA SKPD atau perubahan DPA SKPD dan SPD sebagai dasar pelaksanaan pembayaran.
