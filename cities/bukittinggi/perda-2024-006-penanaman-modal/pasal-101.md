@@ -1,0 +1,2 @@
+# Pasal 101
+Pemerintahan Daerah menjamin partisipasi masyarakat dan transparansi dalam kegiatan Penanaman Modal secara proporsional dan bertanggung jawab, melalui penyediaan media teknologi informasi dan komunikasi untuk menyampaikan usul, saran, masukan, dan pertimbangan baik secara tertulis maupun lisan, rapat dengar pendapat umum, konsultasi publik, musyawarah Daerah dan media lainnya yang dapat dihadiri oleh masyarakat.

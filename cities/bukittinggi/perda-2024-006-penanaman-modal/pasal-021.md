@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Pengembangan Penanaman Modal bagi Usaha Mikro dan Koperasi sebagaimana dimaksud dalam Pasal 14 sampai dengan Pasal 20 dilakukan secara terpadu, berkelanjutan, dan tepat sasaran.
+(2) Pengembangan Penanaman Modal bagi Usaha Mikro dan Koperasi sebagaimana dimaksud pada ayat (1) dilaporkan Perangkat Daerah yang menyelenggarakan urusan pemerintahan di bidang Koperasi, bidang Usaha Mikro, bidang tenaga kerja, bidang industri, bidang perdagangan, bidang pariwisata, bidang pertanian, bidang sosial, bidang pemberdayaan perempuan dan bidang lainnya yang berkaitan dengan pembinaan dan pengembangan Usaha Mikro dan Koperasi secara berkala melalui Dinas kepada Wali Kota.
