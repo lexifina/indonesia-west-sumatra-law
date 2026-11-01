@@ -1,0 +1,17 @@
+{
+ "country": "ID-SB",
+ "name": "West Sumatra (Indonesia)",
+ "tz": "Asia/Jakarta",
+ "future_branch": "future",
+ "publisher": "JDIH kabupaten and kota of Provinsi Sumatera Barat",
+ "history": "as-enacted",
+ "units": [
+  {
+   "id": "bukittinggi",
+   "folder": "cities/bukittinggi",
+   "name": "Kota Bukittinggi",
+   "code": "ID-SB-BUKITTINGGI",
+   "source": "jdih.bukittinggikota.go.id"
+  }
+ ]
+}

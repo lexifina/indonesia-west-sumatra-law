@@ -1,0 +1,8 @@
+{
+  "path": "id-sb",
+  "code": "ID-SB",
+  "name": "West Sumatra (Indonesia)",
+  "level": "province",
+  "repo": "https://github.com/lexifina/indonesia-west-sumatra-law",
+  "build": "built: Peraturan Daerah (Perda) of the kabupaten and kota of Provinsi Sumatera Barat, as enacted, Indonesian text, each unit from its own JDIH website (regencies/<unit>, cities/<unit>)"
+}
